@@ -1,12 +1,13 @@
 # Chempute
-a ss14 chemistry recipe calculator utility
+A Space Station 14 chemistry recipe calculator utility
 
-## build instructions
-1. `g++ chempute.cpp -o build\chempute.exe -O3 --std=c++20`
-2. copy the Reactions folder into the `build` folder
-3. `build\chempute.exe`
-4. enjoy
+## Build instructions
+1. `make'
+2. `build\chempute` or `build/chempute.exe` on Windows
+3. enjoy
 
-modify `chempute_ignore.txt` if it's trying to tell you to make chemicals you would usually just obtain and not make, or if you want to make chemicals you would normally want to obtain
+Reactions are taken from Goobstation but you can just copy another repo's reactions, they are read at runtime so you don't have to rebuild 
 
-if you `cd` into `build` before running it, make sure to copy `chempute_ignore.txt` into `build` first
+Modify `chempute_ignore.txt` if it's trying to tell you to make chemicals you would usually just obtain and not make, or if you want to make chemicals you would normally want to obtain
+
+If you `cd` into `build` before running it, make sure to copy `Reactions` and `chempute_ignore.txt` into `build` first
